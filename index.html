@@ -11,6 +11,7 @@
     <!-- Profile Section -->
     <header>
       <img id="photo" src="" alt="Profile Photo" class="profile-photo">
+            ${edu.schoolImage ? `<img src="${edu.schoolImage}" alt="${edu.institution}" class="school-image">` : ''}
       <h1 id="name"></h1>
       <p id="tagline" class="tagline"></p>
       <p id="bio" class="bio"></p>
