@@ -1,0 +1,59 @@
+{
+  "profile": {
+    "photoUrl": "https://via.placeholder.com/150",
+    "name": "Oscar",
+    "tagline": "IT Student | Diploma in IT, Kabete",
+    "bio": "I'm an IT student passionate about technology, networking, and building practical solutions. I enjoy learning how systems work and applying that knowledge to real-world projects.",
+    "location": "Nairobi, Kenya",
+    "email": "oscarareridonny@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/oscarareridonny-lang"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/oscar"
+    }
+  ],
+  "experience": [
+    {
+      "role": "IT Student",
+      "company": "Kabete National Polytechnic",
+      "startDate": "2023",
+      "endDate": "Present",
+      "description": "Pursuing Diploma in Information Technology with focus on networking and practical solutions."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Diploma in Information Technology",
+      "institution": "Kabete National Polytechnic",
+      "startDate": "2023",
+      "endDate": "Present"
+    }
+  ],
+  "skills": [
+    {
+      "name": "JavaScript"
+    },
+    {
+      "name": "Networking"
+    },
+    {
+      "name": "Problem Solving"
+    },
+    {
+      "name": "HTML/CSS"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Portfolio Website",
+      "description": "Personal portfolio built with HTML, CSS, and JavaScript",
+      "liveUrl": "https://oscarareridonny-lang.github.io",
+      "repoUrl": "https://github.com/oscarareridonny-lang/oscarareridonny-lang.github.io"
+    }
+  ]
+}
