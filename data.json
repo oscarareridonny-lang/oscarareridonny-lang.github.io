@@ -9,12 +9,12 @@
   },
   "socialLinks": [
     {
-      "platform": "GitHub",
-      "url": "https://github.com/oscarareridonny-lang"
+      "platform": "instagram",
+      "url": "https://instagram.com/osir10"
     },
     {
-      "platform": "LinkedIn",
-      "url": "https://linkedin.com/in/oscar"
+      "platform": "instagram",
+      "url": "https://instagram.com/in/osir10"
     }
   ],
   "experience": [
@@ -51,7 +51,7 @@
   "projects": [
     {
       "title": "Portfolio Website",
-      "description": "Personal portfolio built with HTML, CSS, and JavaScript",
+      "description": "Personal portfolio",
       "liveUrl": "https://oscarareridonny-lang.github.io",
       "repoUrl": "https://github.com/oscarareridonny-lang/oscarareridonny-lang.github.io"
     }
