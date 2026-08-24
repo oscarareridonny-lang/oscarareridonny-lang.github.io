@@ -1,113 +1,36 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
+:root {
+  --primary-color: #ff6f61;   /* coral red */
+  --secondary-color: #4a90e2; /* sky blue */
+  --accent-color: #50e3c2;    /* aqua green */
+  --background-color: #f9f9f9;
+}
 body {
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #222;
-  background: #fafafa;
-  line-height: 1.5;
+  background: var(--background-color);
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+.info-box {
+  background: var(--secondary-color);
+  color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  animation: dance 3s infinite;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+.info-box:hover {
+  transform: scale(1.05);
+  background: var(--accent-color);
 }
 
-.profile-header {
-  text-align: center;
-  padding: 40px 20px;
-  background: #1f2937;
-  color: #fff;
-}
-
-.profile-photo {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: 16px;
-  border: 3px solid #fff;
-}
-
-.tagline {
-  color: #9ca3af;
-  margin: 4px 0 16px;
-  font-size: 1.1rem;
-}
-
-.bio {
-  max-width: 600px;
-  margin: 0 auto 12px;
-}
-
-.location {
-  color: #9ca3af;
-  font-size: 0.9rem;
-}
-
-.social-links {
-  margin-top: 16px;
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-}
-
-.social-links a {
-  color: #fff;
-  text-decoration: none;
-  border: 1px solid #4b5563;
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 0.85rem;
-}
-
-.social-links a:hover {
-  background: #374151;
-}
-
-main {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
-section {
-  margin-bottom: 40px;
-}
-
-h2 {
-  border-bottom: 2px solid #1f2937;
-  padding-bottom: 8px;
-  margin-bottom: 16px;
-}
-
-.card {
-  background: #fff;
-  border: 1px solid #e5e7eb;
-  border-radius: 8px;
-  padding: 16px;
-  margin-bottom: 12px;
-}
-
-.card h3 {
-  font-size: 1.05rem;
-}
-
-.card .meta {
-  color: #6b7280;
-  font-size: 0.85rem;
-  margin: 4px 0 8px;
-}
-
-#skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.skill-tag {
-  background: #e5e7eb;
-  padding: 6px 12px;
-  border-radius: 16px;
-  font-size: 0.85rem;
-}
-
-footer {
-  text-align: center;
-  padding: 24px;
-  color: #6b7280;
+@keyframes dance {
+  0%   { transform: translateY(0) rotate(0deg); }
+  25%  { transform: translateY(-10px) rotate(2deg); }
+  50%  { transform: translateY(0) rotate(-2deg); }
+  75%  { transform: translateY(10px) rotate(2deg); }
+  100% { transform: translateY(0) rotate(0deg); }
 }
