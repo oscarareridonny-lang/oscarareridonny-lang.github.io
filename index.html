@@ -2,33 +2,63 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oscar | IT Student</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Oscar</h1>
-  <p>IT Student | Diploma in IT, Kabete</p>
-  <h2>About Me</h2>
-  <!--dancing info boxes-->
-  <div class="info-box">
-    <p>
-      I'm an IT student passionate about technology, networking, and building
-      practical solutions. I enjoy learning how systems work and applying that
-      knowledge to real-world projects.
-    </p>
+  <div class="container">
+    <!-- Profile Section -->
+    <header>
+      <img id="photo" src="" alt="Profile Photo" class="profile-photo">
+      <h1 id="name"></h1>
+      <p id="tagline" class="tagline"></p>
+      <p id="bio" class="bio"></p>
+    </header>
+
+    <!-- Social Links -->
+    <div id="socialLinks" class="social-links"></div>
+
+    <!-- About Me -->
+    <section>
+      <h2>About Me</h2>
+      <div class="info-box">
+        <p id="bio-detail"></p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section>
+      <h2>Experience</h2>
+      <div id="experience"></div>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+      <div id="education"></div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+      <h2>Skills</h2>
+      <div id="skills" class="skills-container"></div>
+    </section>
+
+    <!-- Projects -->
+    <section>
+      <h2>Projects</h2>
+      <div id="projects"></div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a id="email" href=""></a></p>
+      <p>Location: <span id="location"></span></p>
+    </section>
   </div>
 
-  <h2>Skills</h2>
-  <ul>
-    <li>JavaScript</li>
-    <li>Networking</li>
-    <li>Problem Solving</li>
-  </ul>
-
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:oscarareridonny@gmail.com">oscarareridonny@gmail.com</a></p>
-  <p>Location: Nairobi, Kenya</p>
-  <!--link to javascript-->
   <script src="script.js"></script>
 </body>
 </html>
